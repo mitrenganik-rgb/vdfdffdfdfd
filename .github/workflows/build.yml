@@ -20,9 +20,9 @@ jobs:
 
       - name: Extract source archive
         run: |
-          test -f Ferno-Visual-Combat-REAL-1.21.11-CLIENT-2.2.4.zip
+          test -f Ferno-Visual-Combat-REAL-1.21.11-CLIENT-2.2.4-FIXED.zip
           mkdir -p extracted
-          unzip -q Ferno-Visual-Combat-REAL-1.21.11-CLIENT-2.2.4.zip -d extracted
+          unzip -q Ferno-Visual-Combat-REAL-1.21.11-CLIENT-2.2.4-FIXED.zip -d extracted
           PROJECT_DIR="$(find extracted -type f -name build.gradle -print -quit | xargs dirname)"
           test -n "$PROJECT_DIR"
           echo "PROJECT_DIR=$PROJECT_DIR" >> "$GITHUB_ENV"
