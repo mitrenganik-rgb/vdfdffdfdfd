@@ -20,7 +20,7 @@ steps:
 
   - name: Extract source archive
     run: |
-      ZIP="$(ls Ferno-Visual-Combat-REAL-1.21.11-CLIENT-*.zip | sort -V | tail -n 1)"
+      ZIP="$(ls Ferno-Visual-Combat-REAL-1.21.11-CLIENT-2.2.5.zip | sort -V | tail -n 1)"
       test -n "$ZIP"
       echo "Building from $ZIP"
       mkdir -p extracted
